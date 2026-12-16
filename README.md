@@ -115,8 +115,6 @@ My technical work emphasizes **evidence-grounded engineering**: building local-f
 - **2026-11-26**: Pushed updates to [Mannan55/DevOps53013240055](https://github.com/Mannan55/DevOps53013240055) to `main`
 - **2026-11-16**: Pushed updates to [Mannan55/TrustForge](https://github.com/Mannan55/TrustForge) to `main`
 - **2026-11-16**: Pushed updates to [Mannan55/TrustForge](https://github.com/Mannan55/TrustForge) to `feat/three-llm-empirical-benchmark-upgrade`
-- **2026-11-13**: Pushed updates to [Mannan55/Mannan55](https://github.com/Mannan55/Mannan55) to `main`
-- **2026-11-13**: Created branch `feature/soc-case-studies` in [Mannan55/soc-detection-lab](https://github.com/Mannan55/soc-detection-lab)
 <!-- RECENT_ACTIVITY:END -->
 
 ### Latest Project Releases and Tags
